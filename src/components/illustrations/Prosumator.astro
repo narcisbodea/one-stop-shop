@@ -1,0 +1,52 @@
+---
+interface Props {
+  class?: string;
+}
+
+const { class: className = '' } = Astro.props;
+---
+
+<svg class={`w-full h-full ${className}`} viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Person/House -->
+  <circle cx="100" cy="50" r="15" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+  <path d="M85 65 Q100 75 115 65 L115 80 Q100 90 85 80 Z" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+  
+  <!-- House -->
+  <rect x="70" y="90" width="60" height="40" fill="currentColor" class="text-gray-200 dark:text-gray-700" stroke="currentColor" class="text-gray-400 dark:text-gray-600" stroke-width="2"/>
+  <path d="M60 90 L100 65 L140 90 Z" fill="currentColor" class="text-primary-light/50 dark:text-primary-dark/50" stroke="currentColor" class="text-primary-light dark:text-primary-dark" stroke-width="2"/>
+  
+  <!-- Solar panel on roof -->
+  <rect x="85" y="70" width="30" height="15" fill="currentColor" class="text-secondary-light dark:text-secondary-dark" transform="rotate(-30 100 77)"/>
+  
+  <!-- Energy arrows -->
+  <!-- Consumption arrow (down) -->
+  <path d="M50 100 L70 100" stroke="currentColor" class="text-primary-light dark:text-primary-dark" stroke-width="3" marker-end="url(#arrowdown)"/>
+  <text x="40" y="105" text-anchor="end" fill="currentColor" class="text-text-light dark:text-text-dark text-xs">Consum</text>
+  
+  <!-- Production arrow (up) -->
+  <path d="M130 100 L150 100" stroke="currentColor" class="text-secondary-light dark:text-secondary-dark" stroke-width="3" marker-end="url(#arrowup)"/>
+  <text x="160" y="105" text-anchor="start" fill="currentColor" class="text-text-light dark:text-text-dark text-xs">Producție</text>
+  
+  <!-- Grid -->
+  <rect x="70" y="150" width="60" height="30" fill="currentColor" class="text-gray-300 dark:text-gray-700" stroke="currentColor" class="text-gray-500 dark:text-gray-500" stroke-width="2"/>
+  <text x="100" y="170" text-anchor="middle" fill="currentColor" class="text-text-light dark:text-text-dark text-sm font-semibold">REȚEA</text>
+  
+  <!-- Bidirectional arrow -->
+  <path d="M100 130 L100 150" stroke="currentColor" class="text-green-500 dark:text-green-400" stroke-width="3" stroke-dasharray="3,3"/>
+  <path d="M95 135 L100 130 L105 135" stroke="currentColor" class="text-green-500 dark:text-green-400" stroke-width="2" fill="none"/>
+  <path d="M95 145 L100 150 L105 145" stroke="currentColor" class="text-green-500 dark:text-green-400" stroke-width="2" fill="none"/>
+  
+  <!-- Compensation symbol -->
+  <circle cx="100" cy="140" r="8" fill="white" stroke="currentColor" class="text-green-500 dark:text-green-400" stroke-width="2"/>
+  <text x="100" y="144" text-anchor="middle" fill="currentColor" class="text-green-600 dark:text-green-400 text-xs font-bold">=</text>
+  
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrowdown" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+    </marker>
+    <marker id="arrowup" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="currentColor" class="text-secondary-light dark:text-secondary-dark"/>
+    </marker>
+  </defs>
+</svg>

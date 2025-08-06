@@ -1,0 +1,16 @@
+---
+interface Props {
+  showText?: boolean;
+}
+
+const { showText = true } = Astro.props;
+---
+
+<div class="flex items-center space-x-2">
+<img src="/images/lifeloop.png" style="height: 40px;">
+  {showText && (
+    <span class="font-semibold text-primary-light dark:text-primary-dark" style="font-size: 27px;">
+      Bistrița
+    </span>
+  )}
+</div>

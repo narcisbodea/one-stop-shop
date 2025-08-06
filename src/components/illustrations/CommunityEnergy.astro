@@ -1,0 +1,71 @@
+---
+interface Props {
+  class?: string;
+}
+
+const { class: className = '' } = Astro.props;
+---
+
+<svg class={`w-full h-full ${className}`} viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Central solar/wind installation -->
+  <circle cx="150" cy="100" r="40" fill="currentColor" class="text-secondary-light/20 dark:text-secondary-dark/20" stroke="currentColor" class="text-secondary-light dark:text-secondary-dark" stroke-width="2"/>
+  
+  <!-- Solar panel in center -->
+  <rect x="135" y="85" width="30" height="30" fill="currentColor" class="text-secondary-light dark:text-secondary-dark"/>
+  <line x1="143" y1="85" x2="143" y2="115" stroke="currentColor" class="text-gray-600 dark:text-gray-800" stroke-width="0.5"/>
+  <line x1="150" y1="85" x2="150" y2="115" stroke="currentColor" class="text-gray-600 dark:text-gray-800" stroke-width="0.5"/>
+  <line x1="157" y1="85" x2="157" y2="115" stroke="currentColor" class="text-gray-600 dark:text-gray-800" stroke-width="0.5"/>
+  <line x1="135" y1="100" x2="165" y2="100" stroke="currentColor" class="text-gray-600 dark:text-gray-800" stroke-width="0.5"/>
+  
+  <!-- Community members (houses) -->
+  <!-- House 1 - Top -->
+  <g transform="translate(130, 20)">
+    <rect width="40" height="30" fill="currentColor" class="text-gray-200 dark:text-gray-700" stroke="currentColor" class="text-gray-400 dark:text-gray-600" stroke-width="1"/>
+    <path d="M-5 0 L20 -15 L45 0 Z" fill="currentColor" class="text-primary-light/50 dark:text-primary-dark/50" stroke="currentColor" class="text-primary-light dark:text-primary-dark" stroke-width="1"/>
+  </g>
+  
+  <!-- House 2 - Right -->
+  <g transform="translate(220, 85)">
+    <rect width="40" height="30" fill="currentColor" class="text-gray-200 dark:text-gray-700" stroke="currentColor" class="text-gray-400 dark:text-gray-600" stroke-width="1"/>
+    <path d="M-5 0 L20 -15 L45 0 Z" fill="currentColor" class="text-primary-light/50 dark:text-primary-dark/50" stroke="currentColor" class="text-primary-light dark:text-primary-dark" stroke-width="1"/>
+  </g>
+  
+  <!-- House 3 - Bottom -->
+  <g transform="translate(130, 150)">
+    <rect width="40" height="30" fill="currentColor" class="text-gray-200 dark:text-gray-700" stroke="currentColor" class="text-gray-400 dark:text-gray-600" stroke-width="1"/>
+    <path d="M-5 0 L20 -15 L45 0 Z" fill="currentColor" class="text-primary-light/50 dark:text-primary-dark/50" stroke="currentColor" class="text-primary-light dark:text-primary-dark" stroke-width="1"/>
+  </g>
+  
+  <!-- House 4 - Left -->
+  <g transform="translate(40, 85)">
+    <rect width="40" height="30" fill="currentColor" class="text-gray-200 dark:text-gray-700" stroke="currentColor" class="text-gray-400 dark:text-gray-600" stroke-width="1"/>
+    <path d="M-5 0 L20 -15 L45 0 Z" fill="currentColor" class="text-primary-light/50 dark:text-primary-dark/50" stroke="currentColor" class="text-primary-light dark:text-primary-dark" stroke-width="1"/>
+  </g>
+  
+  <!-- Connection lines -->
+  <line x1="150" y1="60" x2="150" y2="50" stroke="currentColor" class="text-secondary-light dark:text-secondary-dark" stroke-width="2" stroke-dasharray="3,3"/>
+  <line x1="190" y1="100" x2="220" y2="100" stroke="currentColor" class="text-secondary-light dark:text-secondary-dark" stroke-width="2" stroke-dasharray="3,3"/>
+  <line x1="150" y1="140" x2="150" y2="150" stroke="currentColor" class="text-secondary-light dark:text-secondary-dark" stroke-width="2" stroke-dasharray="3,3"/>
+  <line x1="110" y1="100" x2="80" y2="100" stroke="currentColor" class="text-secondary-light dark:text-secondary-dark" stroke-width="2" stroke-dasharray="3,3"/>
+  
+  <!-- People icons -->
+  <g transform="translate(145, 25)">
+    <circle r="4" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+    <path d="M-4 6 Q0 10 4 6" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+  </g>
+  
+  <g transform="translate(235, 90)">
+    <circle r="4" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+    <path d="M-4 6 Q0 10 4 6" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+  </g>
+  
+  <g transform="translate(145, 155)">
+    <circle r="4" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+    <path d="M-4 6 Q0 10 4 6" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+  </g>
+  
+  <g transform="translate(55, 90)">
+    <circle r="4" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+    <path d="M-4 6 Q0 10 4 6" fill="currentColor" class="text-primary-light dark:text-primary-dark"/>
+  </g>
+</svg>

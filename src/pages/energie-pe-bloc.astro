@@ -1,0 +1,375 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SolarPanel from '../components/illustrations/SolarPanel.astro';
+import EnergyFlow from '../components/illustrations/EnergyFlow.astro';
+import CommunityEnergy from '../components/illustrations/CommunityEnergy.astro';
+import PartnerSection from '../components/PartnerSection.astro';
+---
+
+<Layout title="Ghid #EnergiePeBloc - LOOP Bistrița">
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-primary-light/20 to-secondary-light/20 dark:from-primary-dark/20 dark:to-secondary-dark/20 py-16">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center gap-8">
+          <div class="lg:w-1/2">
+            <h1 class="text-4xl lg:text-5xl font-bold mb-6 text-primary-light dark:text-primary-dark">
+              Ghid #EnergiePeBloc
+            </h1>
+            <p class="text-xl mb-6 opacity-90">
+              Dacă ești interesat de instalarea unor Panouri Fotovoltaice pe bloc și injectarea energiei în rețea, află din acest ghid ce presupune acest proces legal, tehnic și financiar. De la A-Z.
+            </p>
+            <a href="#" class="inline-flex items-center px-6 py-3 bg-primary-light dark:bg-primary-dark text-white dark:text-bg-dark rounded-lg font-semibold hover:scale-105 transition-transform shadow-md">
+              <span>Descarcă ghidul complet PDF</span>
+              <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"></path>
+              </svg>
+            </a>
+          </div>
+          <div class="lg:w-1/2">
+            <SolarPanel class="max-w-md mx-auto" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pe Scurt Section -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-primary-light dark:text-primary-dark">
+          #PeScurt despre prosumatori
+        </h2>
+        
+        <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto mb-12">
+          <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-lg border border-gray-100 dark:border-gray-700">
+            <h3 class="text-xl font-semibold mb-4 text-primary-light dark:text-primary-dark">LEGAL</h3>
+            <p class="text-sm mb-3">Un prosumator este orice persoană fizică și juridică, care consumă și produce energie. Sub 200 kW beneficiază de compensare cantitativă, iar între 20-400 kW de compensare financiară.</p>
+            <p class="text-sm">Un bloc nu diferă mult de un prosumator obișnuit. Asociația de proprietari are nevoie în plus de acordul proprietarilor spațiilor comune.</p>
+          </div>
+          
+          <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-lg border border-gray-100 dark:border-gray-700">
+            <h3 class="text-xl font-semibold mb-4 text-secondary-light dark:text-secondary-dark">TEHNIC</h3>
+            <p class="text-sm mb-3">Dacă imobilul a fost proiectat și executat corect, greutatea panourilor (de doar 10kg/m²) nu va fi o problemă pentru structura blocului.</p>
+            <p class="text-sm">Structura recomandată pentru acoperișurile de tip terasă folosește greutăți pentru a nu afecta hidroizolația, fiind sigură la vânturi și furtuni.</p>
+          </div>
+          
+          <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-lg border border-gray-100 dark:border-gray-700">
+            <h3 class="text-xl font-semibold mb-4 text-green-600 dark:text-green-400">FINANCIAR</h3>
+            <p class="text-sm mb-3">Costul orientativ total este de 1.100EUR / 1kW putere instalată, variind în funcție de amplasare, calitatea și echipamentele alese.</p>
+            <p class="text-sm">Surplusul energiei produse se scade din factura de consum, se reportează și poate fi utilizat pe o perioadă de maxim 24 de luni.</p>
+          </div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto">
+          <EnergyFlow class="w-full" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Componentele unui sistem fotovoltaic -->
+    <section class="py-16 bg-gray-50 dark:bg-gray-900/50">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-primary-light dark:text-primary-dark">
+          Componentele unui sistem fotovoltaic
+        </h2>
+        
+        <div class="max-w-4xl mx-auto">
+          <div class="bg-white dark:bg-gray-800 rounded-lg p-8 shadow-lg border border-gray-100 dark:border-gray-700">
+            <p class="text-lg mb-6">
+              Un sistem fotovoltaic este compus din unul sau mai multe panouri solare care, în combinație cu un invertor și alte elemente, folosesc energia soarelui pentru a genera electricitate.
+            </p>
+            
+            <div class="grid md:grid-cols-2 gap-4">
+              <div class="space-y-3">
+                <div class="flex items-start">
+                  <svg class="w-6 h-6 text-secondary-light dark:text-secondary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                  </svg>
+                  <span><strong>Panouri fotovoltaice</strong> - produc energie de la soare</span>
+                </div>
+                
+                <div class="flex items-start">
+                  <svg class="w-6 h-6 text-secondary-light dark:text-secondary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"></path>
+                  </svg>
+                  <span><strong>Structura de montaj</strong> - susține panourile</span>
+                </div>
+                
+                <div class="flex items-start">
+                  <svg class="w-6 h-6 text-secondary-light dark:text-secondary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                  </svg>
+                  <span><strong>Invertor</strong> - transformă energia + Modul comunicație</span>
+                </div>
+                
+                <div class="flex items-start">
+                  <svg class="w-6 h-6 text-secondary-light dark:text-secondary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                  </svg>
+                  <span><strong>Contor dublu-sens</strong> - cuantifică cât consumi/produci</span>
+                </div>
+              </div>
+              
+              <div class="space-y-3">
+                <div class="flex items-start">
+                  <svg class="w-6 h-6 text-secondary-light dark:text-secondary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                  </svg>
+                  <span><strong>Materiale conexiuni</strong> - cabluri, conectori</span>
+                </div>
+                
+                <div class="flex items-start">
+                  <svg class="w-6 h-6 text-secondary-light dark:text-secondary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path>
+                  </svg>
+                  <span><strong>Tablou electric</strong> - cu legare la pământ</span>
+                </div>
+                
+                <div class="flex items-start">
+                  <svg class="w-6 h-6 text-secondary-light dark:text-secondary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                  </svg>
+                  <span><strong>Acumulatori</strong> - opțional, pentru stocare</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Etapele pentru a deveni prosumator -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-primary-light dark:text-primary-dark">
+          Etapele pentru a deveni prosumator
+        </h2>
+        
+        <div class="max-w-4xl mx-auto">
+          <div class="space-y-6">
+            <!-- Etapa 1 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-100 dark:border-gray-700">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-primary-light dark:bg-primary-dark rounded-full flex items-center justify-center text-white dark:text-bg-dark font-bold text-xl mr-4">
+                  1
+                </div>
+                <h3 class="text-xl font-semibold">ACORD - Acordul Asociației</h3>
+                <span class="ml-auto text-sm text-gray-500">aprox 14 zile</span>
+              </div>
+              <p>Obținerea de la proprietarii spațiilor comune dreptul de uz și de servitute asupra proprietăților acestora, pentru executarea lucrărilor necesare realizării rețelei electrice.</p>
+            </div>
+            
+            <!-- Etapa 2 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-100 dark:border-gray-700">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-primary-light dark:bg-primary-dark rounded-full flex items-center justify-center text-white dark:text-bg-dark font-bold text-xl mr-4">
+                  2
+                </div>
+                <h3 class="text-xl font-semibold">INSTALARE - Proiectarea și Montarea</h3>
+                <span class="ml-auto text-sm text-gray-500">aprox 14 zile</span>
+              </div>
+              <p>Se contractează un operator economic care deține atestat ANRE pentru executarea lucrărilor. Acesta trebuie să ia în considerare limitările din panou și să aibă grijă la păstrarea hidroizolației terasei.</p>
+            </div>
+            
+            <!-- Etapa 3 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-100 dark:border-gray-700">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-primary-light dark:bg-primary-dark rounded-full flex items-center justify-center text-white dark:text-bg-dark font-bold text-xl mr-4">
+                  3
+                </div>
+                <h3 class="text-xl font-semibold">RACORDARE - Racordarea la Rețea</h3>
+                <span class="ml-auto text-sm text-gray-500">aprox 17 zile</span>
+              </div>
+              <p>Asociația transmite notificare și documente la Operatorul de Rețea. OR înlocuiește contorul și transmite certificatul de racordare care atestă calitatea de prosumator.</p>
+            </div>
+            
+            <!-- Etapa 4 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-100 dark:border-gray-700">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-primary-light dark:bg-primary-dark rounded-full flex items-center justify-center text-white dark:text-bg-dark font-bold text-xl mr-4">
+                  4
+                </div>
+                <h3 class="text-xl font-semibold">CONTRACTARE - Semnarea Contractului</h3>
+                <span class="ml-auto text-sm text-gray-500">aprox 21 zile</span>
+              </div>
+              <p>Asociația transmite furnizorului certificatul de racordare și cerere de încheiere a contractului. Furnizorul emite contractul în maxim 10 zile lucrătoare.</p>
+            </div>
+            
+            <!-- Etapa 5 -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-md border border-gray-100 dark:border-gray-700">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-green-600 dark:bg-green-500 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
+                  5
+                </div>
+                <h3 class="text-xl font-semibold">COMPENSARE - Compensarea pe factură</h3>
+                <span class="ml-auto text-sm text-gray-500">max 28/31 zile</span>
+              </div>
+              <p>Furnizorul realizează factură lunară de compensare cantitativă. Prosumatorii pot utiliza energia reportată pe o perioadă de maximum 24 de luni.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aspecte Section with Questions -->
+    <section class="py-16 bg-gray-50 dark:bg-gray-900/50">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-primary-light dark:text-primary-dark">
+          Întrebări frecvente
+        </h2>
+        
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <!-- Legal Questions -->
+          <div>
+            <h3 class="text-2xl font-semibold mb-6 text-primary-light dark:text-primary-dark">Aspecte Legale</h3>
+            
+            <div class="space-y-4">
+              <div class="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md border border-gray-100 dark:border-gray-700">
+                <h4 class="font-semibold mb-2">Unde poți monta PV?</h4>
+                <p class="text-sm">Pe teren, pe acoperiș sau pe terase, asigurându-te că proiectarea și montarea a fost realizată de o firmă autorizată.</p>
+              </div>
+              
+              <div class="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md border border-gray-100 dark:border-gray-700">
+                <h4 class="font-semibold mb-2">Câte poți monta?</h4>
+                <p class="text-sm">Trebuie să te încadrezi în limita de putere de max 400kW, de limitele date de branșament și de greutatea întregului ansamblu.</p>
+              </div>
+              
+              <div class="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md border border-gray-100 dark:border-gray-700">
+                <h4 class="font-semibold mb-2">Cine poate monta?</h4>
+                <p class="text-sm">Atât asociația de proprietari, cât și locatarii, în funcție de cine deține drept de utilizare asupra spațiului, fiecare cu propriul contor.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Technical Questions -->
+          <div>
+            <h3 class="text-2xl font-semibold mb-6 text-secondary-light dark:text-secondary-dark">Aspecte Tehnice</h3>
+            
+            <div class="space-y-4">
+              <div class="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md border border-gray-100 dark:border-gray-700">
+                <h4 class="font-semibold mb-2">Ține structura?</h4>
+                <p class="text-sm">Greutatea panourilor (de doar 10kg/m²) nu va fi o problemă, dacă imobilul a fost proiectat și executat conform normelor.</p>
+              </div>
+              
+              <div class="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md border border-gray-100 dark:border-gray-700">
+                <h4 class="font-semibold mb-2">Afectarea hidroizolației?</h4>
+                <p class="text-sm">Structura pentru acoperișurile de tip terasă folosește greutăți pentru a nu afecta hidroizolația, fiind sigură la vânturi și furtuni.</p>
+              </div>
+              
+              <div class="bg-white dark:bg-gray-800 rounded-lg p-4 shadow-md border border-gray-100 dark:border-gray-700">
+                <h4 class="font-semibold mb-2">Câtă energie produce?</h4>
+                <p class="text-sm">Estimativ, un sistem PV cu o putere instalată de 1kW, cu orientare optimă, produce aproximativ 1200 kWh/an.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estimari Costuri -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-primary-light dark:text-primary-dark">
+          Estimări Costuri și Amortizare
+        </h2>
+        
+        <div class="overflow-x-auto">
+          <table class="mx-auto bg-white dark:bg-gray-800 rounded-lg shadow-lg overflow-hidden">
+            <thead>
+              <tr class="bg-primary-light dark:bg-primary-dark text-white dark:text-bg-dark">
+                <th class="px-6 py-4 text-left">Putere instalată</th>
+                <th class="px-6 py-4 text-center">5 kW</th>
+                <th class="px-6 py-4 text-center">10 kW</th>
+                <th class="px-6 py-4 text-center">27 kW</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 dark:divide-gray-700">
+              <tr>
+                <td class="px-6 py-4 font-medium">Cost total</td>
+                <td class="px-6 py-4 text-center">~5.500 EUR</td>
+                <td class="px-6 py-4 text-center">~11.000 EUR</td>
+                <td class="px-6 py-4 text-center">~30.000 EUR</td>
+              </tr>
+              <tr>
+                <td class="px-6 py-4 font-medium">Suprafață necesară</td>
+                <td class="px-6 py-4 text-center">41 m²</td>
+                <td class="px-6 py-4 text-center">78 m²</td>
+                <td class="px-6 py-4 text-center">204 m²</td>
+              </tr>
+              <tr>
+                <td class="px-6 py-4 font-medium">Producție anuală</td>
+                <td class="px-6 py-4 text-center">6.000 kWh</td>
+                <td class="px-6 py-4 text-center">12.000 kWh</td>
+                <td class="px-6 py-4 text-center">32.400 kWh</td>
+              </tr>
+              <tr>
+                <td class="px-6 py-4 font-medium">Economie anuală</td>
+                <td class="px-6 py-4 text-center">1.227 EUR</td>
+                <td class="px-6 py-4 text-center">2.454 EUR</td>
+                <td class="px-6 py-4 text-center">6.625 EUR</td>
+              </tr>
+              <tr class="bg-gray-50 dark:bg-gray-900">
+                <td class="px-6 py-4 font-bold">Durată amortizare</td>
+                <td class="px-6 py-4 text-center font-bold text-green-600 dark:text-green-400">7-8 ani</td>
+                <td class="px-6 py-4 text-center font-bold text-green-600 dark:text-green-400">7-8 ani</td>
+                <td class="px-6 py-4 text-center font-bold text-green-600 dark:text-green-400">7-8 ani</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <div class="mt-8 max-w-2xl mx-auto bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg p-4">
+          <p class="text-sm">
+            <strong>Ipoteze de lucru:</strong> Prețul energiei electrice: 80 bani/kWh • 1 kW instalat produce anual 1.200 kWh • 50% din energie este consumată local, 50% injectată în rețea
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Illustration -->
+    <section class="py-16 bg-gradient-to-br from-secondary-light/10 to-primary-light/10 dark:from-secondary-dark/10 dark:to-primary-dark/10">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-8">
+          <h2 class="text-3xl font-bold mb-4 text-primary-light dark:text-primary-dark">
+            Împreună pentru energie verde
+          </h2>
+          <p class="text-xl opacity-90 max-w-2xl mx-auto">
+            Asociațiile de proprietari pot deveni actori importanți în tranziția energetică, contribuind la un viitor mai sustenabil pentru comunitate.
+          </p>
+        </div>
+        <CommunityEnergy class="max-w-2xl mx-auto" />
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-br from-secondary-light to-primary-light dark:from-secondary-dark dark:to-primary-dark">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold mb-6 text-white dark:text-bg-dark">
+          Începe călătoria către independența energetică
+        </h2>
+        <p class="text-xl mb-8 text-white/90 dark:text-bg-dark/90 max-w-2xl mx-auto">
+          Descarcă ghidul complet și află tot ce trebuie să știi pentru a instala panouri fotovoltaice pe bloc.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#" class="inline-flex items-center px-8 py-3 bg-white dark:bg-bg-dark text-secondary-light dark:text-secondary-dark rounded-lg font-semibold hover:scale-105 transition-transform shadow-lg">
+            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"></path>
+            </svg>
+            <span>Descarcă Ghidul PDF</span>
+          </a>
+          <a href="/contact" class="px-8 py-3 bg-white/20 dark:bg-bg-dark/20 text-white dark:text-text-dark rounded-lg font-semibold hover:bg-white/30 dark:hover:bg-bg-dark/30 transition-colors backdrop-blur-sm">
+            Solicită consultanță
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <PartnerSection variant="secondary" />
+  
+  <Footer />
+</Layout>

@@ -1,0 +1,224 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import PartnerSection from '../components/PartnerSection.astro';
+---
+
+<Layout title="One Stop Shop (OSS) - LOOP Bistrița">
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-secondary-light/20 to-primary-light/20 dark:from-secondary-dark/20 dark:to-primary-dark/20 py-16">
+      <div class="container mx-auto px-4">
+        <h1 class="text-4xl lg:text-5xl font-bold text-center mb-6 text-primary-light dark:text-primary-dark">
+          One Stop Shop
+        </h1>
+        <p class="text-xl text-center max-w-3xl mx-auto opacity-90">
+          Punctul tău de informare centralizat pentru tot ce înseamnă eficiență energetică și tranziție verde
+        </p>
+      </div>
+    </section>
+
+    <!-- What is OSS -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-3xl font-bold mb-8 text-primary-light dark:text-primary-dark">
+            Definiție și scop
+          </h2>
+          
+          <p class="text-lg mb-6">
+            OSS este un punct de informare centralizat — atât fizic, cât și online — menit să faciliteze accesul la informații relevante privind:
+          </p>
+          
+          <div class="grid md:grid-cols-2 gap-4 mb-8">
+            <div class="bg-primary-light/10 dark:bg-primary-dark/10 rounded-lg p-6">
+              <h3 class="text-lg font-semibold mb-3 text-primary-light dark:text-primary-dark">Informații despre:</h3>
+              <ul class="space-y-2">
+                <li>• Eficiența energetică în clădiri și gospodării</li>
+                <li>• Legislație și reglementări naționale</li>
+                <li>• Oportunități de finanțare în energie regenerabilă</li>
+                <li>• Monitorizarea progresului țintelor naționale</li>
+              </ul>
+            </div>
+            
+            <div class="bg-secondary-light/10 dark:bg-secondary-dark/10 rounded-lg p-6">
+              <h3 class="text-lg font-semibold mb-3 text-secondary-light dark:text-secondary-dark">Obiective:</h3>
+              <ul class="space-y-2">
+                <li>• Facilitarea accesului la informații</li>
+                <li>• Sprijin pentru aplicarea la finanțări</li>
+                <li>• Digitalizarea proceselor energetice</li>
+                <li>• Monitorizarea progresului local</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="py-16 bg-secondary-light/5 dark:bg-secondary-dark/5">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-primary-light dark:text-primary-dark">
+          Servicii oferite
+        </h2>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          <div class="bg-white dark:bg-gray-900 rounded-lg p-6 shadow-md">
+            <div class="w-12 h-12 bg-primary-light dark:bg-primary-dark rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-bg-dark dark:text-bg-light" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Informare & Consiliere</h3>
+            <p>Asupra legislației, programelor de finanțare și oportunităților practice</p>
+          </div>
+          
+          <div class="bg-white dark:bg-gray-900 rounded-lg p-6 shadow-md">
+            <div class="w-12 h-12 bg-primary-light dark:bg-primary-dark rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-bg-dark dark:text-bg-light" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Actualizări PNRR</h3>
+            <p>Investițiile I4 și I7, anunțuri, calendar, ghiduri și linkuri utile</p>
+          </div>
+          
+          <div class="bg-white dark:bg-gray-900 rounded-lg p-6 shadow-md">
+            <div class="w-12 h-12 bg-primary-light dark:bg-primary-dark rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-bg-dark dark:text-bg-light" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Help-desk PNRR</h3>
+            <p>Adrese dedicate și informații despre depunerea corectă a formularului Smart-PDF</p>
+          </div>
+          
+          <div class="bg-white dark:bg-gray-900 rounded-lg p-6 shadow-md">
+            <div class="w-12 h-12 bg-secondary-light dark:bg-secondary-dark rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Suport Dosare</h3>
+            <p>OSS primește operatorii economici și ajută cu instrucțiuni de predare</p>
+          </div>
+          
+          <div class="bg-white dark:bg-gray-900 rounded-lg p-6 shadow-md">
+            <div class="w-12 h-12 bg-secondary-light dark:bg-secondary-dark rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Consultanță Gratuită</h3>
+            <p>Pentru proiecte de eficiență energetică și tranziție verde</p>
+          </div>
+          
+          <div class="bg-white dark:bg-gray-900 rounded-lg p-6 shadow-md">
+            <div class="w-12 h-12 bg-secondary-light dark:bg-secondary-dark rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Monitorizare Progres</h3>
+            <p>Urmărirea implementării proiectelor și atingerea țintelor locale</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organization -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-primary-light dark:text-primary-dark">
+          Organizare și structură
+        </h2>
+        
+        <div class="max-w-4xl mx-auto">
+          <div class="bg-white dark:bg-gray-900 rounded-lg p-8 shadow-lg mb-8">
+            <p class="text-lg mb-6">
+              OSS este organizat de consiliile județene / primării, adesea ca departament / compartiment specializat în eficiență energetică.
+            </p>
+            
+            <p class="text-lg mb-6">
+              În unele județe, OSS colaborează cu firme specializate și ONG-uri (audit, construcții, arhitectură) pentru consiliere profesională.
+            </p>
+            
+            <div class="bg-primary-light/10 dark:bg-primary-dark/10 rounded-lg p-6">
+              <h3 class="text-xl font-semibold mb-4 text-primary-light dark:text-primary-dark">
+                Contact și accesibilitate
+              </h3>
+              <ul class="space-y-2">
+                <li>• Program de audiență regulat (ex: Miercuri 10–12)</li>
+                <li>• Linie telefonică dedicată</li>
+                <li>• Adrese email dedicate: oss@[domeniu județ].ro</li>
+                <li>• Platformă online pentru cereri și informații</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resources -->
+    <section class="py-16 bg-primary-light/10 dark:bg-primary-dark/10">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-primary-light dark:text-primary-dark">
+          Resurse disponibile
+        </h2>
+        
+        <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <div class="bg-white dark:bg-gray-900 rounded-lg p-6 shadow-md text-center">
+            <svg class="w-12 h-12 text-primary-light dark:text-primary-dark mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+            </svg>
+            <h3 class="text-lg font-semibold mb-2">Ghiduri actualizate</h3>
+            <p class="text-sm">Ghiduri PNRR, legislație și proceduri</p>
+          </div>
+          
+          <div class="bg-white dark:bg-gray-900 rounded-lg p-6 shadow-md text-center">
+            <svg class="w-12 h-12 text-primary-light dark:text-primary-dark mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+            </svg>
+            <h3 class="text-lg font-semibold mb-2">Formulare Smart-PDF</h3>
+            <p class="text-sm">Documente necesare pentru aplicații</p>
+          </div>
+          
+          <div class="bg-white dark:bg-gray-900 rounded-lg p-6 shadow-md text-center">
+            <svg class="w-12 h-12 text-primary-light dark:text-primary-dark mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+            </svg>
+            <h3 class="text-lg font-semibold mb-2">Calendar apeluri</h3>
+            <p class="text-sm">Date limită și termene importante</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="py-16 bg-gradient-to-br from-secondary-light to-primary-light dark:from-secondary-dark dark:to-primary-dark">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold mb-6 text-white dark:text-bg-dark">
+          Ai nevoie de ajutor?
+        </h2>
+        <p class="text-xl mb-8 text-white/90 dark:text-bg-dark/90 max-w-2xl mx-auto">
+          Echipa OSS este aici să te sprijine în proiectele tale de eficiență energetică. Contactează-ne pentru programare sau informații suplimentare.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="/contact" class="inline-block px-8 py-3 bg-white dark:bg-bg-dark text-secondary-light dark:text-secondary-dark rounded-lg font-semibold hover:scale-105 transition-transform shadow-lg">
+            Programează o întâlnire
+          </a>
+          <a href="mailto:oss@loop-bistrita.ro" class="inline-block px-8 py-3 bg-white/20 dark:bg-bg-dark/20 text-white dark:text-text-dark rounded-lg font-semibold hover:bg-white/30 dark:hover:bg-bg-dark/30 transition-colors backdrop-blur-sm">
+            Trimite email
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <PartnerSection variant="secondary" />
+  
+  <Footer />
+</Layout>

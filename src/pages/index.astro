@@ -1,0 +1,271 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import CommunityEnergy from '../components/illustrations/CommunityEnergy.astro';
+import SolarPanel from '../components/illustrations/SolarPanel.astro';
+import PartnerSection from '../components/PartnerSection.astro';
+---
+
+<Layout title="LOOP Bistrița - Comunități de Energie">
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+      <div class="container mx-auto px-4 py-16 lg:py-24">
+        <div class="text-center max-w-4xl mx-auto">
+          <h1 class="text-4xl lg:text-6xl font-bold mb-6 gradient-text">
+            Bistrița se energizează prin LOOP
+          </h1>
+          <p class="text-xl lg:text-2xl mb-8 opacity-90">
+            Împreună construim comunități energetice sustenabile și oferim suport pentru eficiență energetică
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="/comunitate-energie" class="px-8 py-3 bg-eco-gradient text-white rounded-lg font-semibold hover:scale-105 transition-all duration-300 eco-shadow hover:shadow-xl">
+              Descoperă Comunitățile de Energie
+            </a>
+            <a href="/one-stop-shop" class="px-8 py-3 bg-solar-gradient text-white rounded-lg font-semibold hover:scale-105 transition-all duration-300 solar-glow hover:shadow-xl">
+              Accesează One Stop Shop
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Decorative element -->
+      <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-surface-light dark:from-surface-dark to-transparent"></div>
+    </section>
+<section>
+        <!-- <img src="/images/animatie.svg" alt="Animatie" class=" inset-0 w-full h-full object-cover opacity-70" /> -->
+
+</section>
+    <!-- Partner Section - Primary -->
+
+
+    <!-- What are Energy Communities -->
+    <section class="py-16 bg-gradient-to-br from-surface-light to-bg-light dark:from-surface-dark dark:to-bg-dark">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 gradient-text">
+          Ce sunt comunitățile de energie?
+        </h2>
+        
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <div class="order-2 md:order-1">
+            <p class="text-lg mb-6">
+              Comunitățile de energie sunt entități locale formate din cetățeni, autorități publice și întreprinderi mici care colaborează pentru a produce, consuma, distribui și stoca energie regenerabilă.
+            </p>
+            <p class="text-lg mb-6">
+              Acestea au o structură democratică, iar scopul principal nu este profitul, ci <b>beneficiul comunității locale</b>.
+            </p>
+            <p>Conform legislației europene și naționale, o comunitate de energie poate:</p>
+            <ul class="space-y-3">
+              <li class="flex items-start">
+                <svg class="w-6 h-6 text-primary-light dark:text-primary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span>Produce energie din surse regenerabile (solar, eolian, hidro)</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-6 h-6 text-primary-light dark:text-primary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span>Furnizează energie locală membrilor</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-6 h-6 text-primary-light dark:text-primary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span>Stochează energie și redistribuie surplusul</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-6 h-6 text-primary-light dark:text-primary-dark mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span>Accesează fonduri nerambursabile pentru eficiență energetică</span>
+              </li>
+            </ul>
+          </div>
+          
+          <div class="order-1 md:order-2 flex items-center justify-center">
+            <img src="/images/lifeloop.png" alt="LOOP - Comunități de energie" class="max-w-sm w-full rounded-lg shadow-lg" />
+          </div>
+        </div>
+        
+        <div class="mt-12 bg-gradient-to-br from-primary-light/10 to-secondary-light/10 dark:from-primary-dark/10 dark:to-secondary-dark/10 rounded-xl p-8 max-w-3xl mx-auto eco-shadow">
+            <h3 class="text-xl font-semibold mb-4 text-primary-light dark:text-primary-dark">
+              Cine poate înființa o comunitate de energie?
+            </h3>
+            <h4>Conform <a href="https://cooperativadeenergie.ro/faq" target="_blank" rel="noopener noreferrer">https://cooperativadeenergie.ro/faq:</a></h4>
+            <ul class="space-y-2">
+              <li>• Cetățeni</li>
+              <li>• Autorități locale (precum primării)</li>
+              <li>• ONG-uri</li>
+              <li>• IMM-uri</li>
+              <li>• Asociații de proprietari</li>
+              <li>• Școli, spitale, alte entități non-profit</li>
+            </ul>
+            <p class="mt-4 text-sm opacity-80">
+              Condiția principală este controlul democratic și local, fără participarea companiilor mari de energie.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 gradient-text">
+          Beneficiile unei comunități de energie
+        </h2>
+        
+        <div class="text-center mb-8">
+          <p class="text-lg mb-4">Vrei să afli cum poți instala panouri pe bloc?</p>
+          <a href="/energie-pe-bloc" class="inline-flex items-center px-6 py-3 bg-solar-gradient text-white rounded-lg font-semibold hover:scale-105 transition-all duration-300 solar-glow hover:shadow-xl">
+            <span>Citește Ghidul #EnergiePeBloc</span>
+            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-surface-light dark:bg-surface-dark rounded-lg p-6 eco-shadow hover:shadow-xl transition-shadow border border-primary-light/20 dark:border-primary-dark/20">
+            <div class="w-12 h-12 bg-eco-gradient rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Reducerea facturilor</h3>
+            <p>Economii semnificative la facturile de energie pentru toți membrii comunității</p>
+          </div>
+          
+          <div class="bg-surface-light dark:bg-surface-dark rounded-lg p-6 eco-shadow hover:shadow-xl transition-shadow border border-primary-light/20 dark:border-primary-dark/20">
+            <div class="w-12 h-12 bg-eco-gradient rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Independență energetică</h3>
+            <p>Creșterea gradului de independență energetică locală și reziliență</p>
+          </div>
+          
+          <div class="bg-surface-light dark:bg-surface-dark rounded-lg p-6 eco-shadow hover:shadow-xl transition-shadow border border-primary-light/20 dark:border-primary-dark/20">
+            <div class="w-12 h-12 bg-eco-gradient rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Comunitate puternică</h3>
+            <p>Consolidarea relațiilor din comunitate și sprijinirea economiei locale</p>
+          </div>
+          
+          <div class="bg-surface-light dark:bg-surface-dark rounded-lg p-6 eco-shadow hover:shadow-xl transition-shadow border border-primary-light/20 dark:border-primary-dark/20">
+            <div class="w-12 h-12 bg-solar-gradient rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Protejarea mediului</h3>
+            <p>Utilizarea surselor verzi și contribuția la combaterea crizei climatice</p>
+          </div>
+          
+          <div class="bg-surface-light dark:bg-surface-dark rounded-lg p-6 eco-shadow hover:shadow-xl transition-shadow border border-primary-light/20 dark:border-primary-dark/20">
+            <div class="w-12 h-12 bg-solar-gradient rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Locuri de muncă</h3>
+            <p>Crearea de locuri de muncă locale în domeniul energiei regenerabile</p>
+          </div>
+          
+          <div class="bg-surface-light dark:bg-surface-dark rounded-lg p-6 eco-shadow hover:shadow-xl transition-shadow border border-primary-light/20 dark:border-primary-dark/20">
+            <div class="w-12 h-12 bg-solar-gradient rounded-full flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Fonduri europene</h3>
+            <p>Posibilitatea atragerii de fonduri europene pentru dezvoltare durabilă</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OSS Section -->
+    <section class="py-16 bg-gradient-to-br from-primary-light/10 to-accent-light/20 dark:from-primary-dark/10 dark:to-accent-dark/20">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 gradient-text">
+          One Stop Shop (OSS)
+        </h2>
+        
+        <div class="text-center mb-8">
+          <div class="inline-flex items-center justify-center w-24 h-24 bg-eco-gradient rounded-full eco-shadow">
+            <svg class="w-12 h-12 text-primary-light dark:text-primary-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+            </svg>
+          </div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto">
+          <p class="text-lg mb-8 text-center">
+            OSS este un serviciu oferit de administrațiile publice locale pentru a sprijini cetățenii în tranziția energetică.
+          </p>
+          
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-surface-light dark:bg-surface-dark rounded-lg p-6 eco-shadow">
+              <h3 class="text-xl font-semibold mb-4 text-primary-light dark:text-primary-dark">Servicii oferite:</h3>
+              <ul class="space-y-2">
+                <li>• Informare despre măsuri de eficiență energetică</li>
+                <li>• Ghidaj privind proiectele finanțabile din PNRR</li>
+                <li>• Sprijin pentru completarea documentației</li>
+                <li>• Facilitarea digitalizării proceselor energetice</li>
+              </ul>
+            </div>
+            
+            <div class="bg-surface-light dark:bg-surface-dark rounded-lg p-6 eco-shadow">
+              <h3 class="text-xl font-semibold mb-4 text-primary-light dark:text-primary-dark">Cum vă ajutăm:</h3>
+              <ul class="space-y-2">
+                <li>• Consultanță gratuită pentru eficiență energetică</li>
+                <li>• Acces la informații actualizate despre finanțări</li>
+                <li>• Suport tehnic pentru aplicații</li>
+                <li>• Monitorizarea progresului proiectelor</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="text-center mt-8">
+            <a href="/one-stop-shop" class="inline-block px-8 py-3 bg-eco-gradient text-white rounded-lg font-semibold hover:scale-105 transition-all duration-300 eco-shadow hover:shadow-xl">
+              Accesează OSS
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-eco-gradient">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold mb-6 text-white dark:text-bg-dark">
+          Vrei să te implici?
+        </h2>
+        <p class="text-xl mb-8 text-white/90 dark:text-bg-dark/90 max-w-2xl mx-auto">
+          Începe cu un grup local de inițiativă și discută cu responsabilii locali. Împreună putem construi un viitor energetic sustenabil.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="/contact" class="px-8 py-3 bg-white text-primary-light rounded-lg font-semibold hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
+            Contactează-ne
+          </a>
+          <a href="/resurse" class="px-8 py-3 bg-white/20 text-white rounded-lg font-semibold hover:bg-white/30 transition-all duration-300 backdrop-blur-sm">
+            Vezi Resursele
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Partner Section - Secondary -->
+  <PartnerSection variant="secondary" />
+  
+  <Footer />
+</Layout>

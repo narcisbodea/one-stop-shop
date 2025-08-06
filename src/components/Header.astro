@@ -1,0 +1,49 @@
+---
+import Logo from './Logo.astro';
+---
+
+<header class="sticky top-0 z-40 bg-surface-light/95 dark:bg-surface-dark/95 backdrop-blur-md eco-shadow border-b border-primary-light/10 dark:border-primary-dark/10">
+  <nav class="container mx-auto px-4 py-4">
+    <div class="flex items-center justify-between">
+      <a href="/" class="hover:scale-105 transition-transform">
+        <Logo size="medium" />
+      </a>
+      
+      <button id="mobile-menu-button" class="lg:hidden p-2 rounded-md bg-primary-light/10 dark:bg-primary-dark/10 hover:bg-primary-light/20 dark:hover:bg-primary-dark/20 transition-colors">
+        <svg class="w-6 h-6 text-primary-light dark:text-primary-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+      
+      <ul class="hidden lg:flex items-center space-x-8">
+        <li><a href="/" class="font-medium hover:text-primary-light dark:hover:text-primary-dark transition-colors">Acasă</a></li>
+        <li><a href="/comunitate-energie" class="font-medium hover:text-primary-light dark:hover:text-primary-dark transition-colors">Comunități de Energie</a></li>
+        <li><a href="/energie-pe-bloc" class="font-medium hover:text-primary-light dark:hover:text-primary-dark transition-colors">#EnergiePeBloc</a></li>
+        <li><a href="/one-stop-shop" class="font-medium hover:text-primary-light dark:hover:text-primary-dark transition-colors">One Stop Shop</a></li>
+        <li><a href="/resurse" class="font-medium hover:text-primary-light dark:hover:text-primary-dark transition-colors">Resurse</a></li>
+        <li><a href="/contact" class="px-4 py-2 bg-eco-gradient text-white rounded-lg font-semibold hover:scale-105 transition-all duration-300 eco-shadow">Contact</a></li>
+      </ul>
+    </div>
+    
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden lg:hidden mt-4 pt-4 border-t border-primary-light/20 dark:border-primary-dark/20">
+      <ul class="space-y-2">
+        <li><a href="/" class="block py-2 hover:text-primary-light dark:hover:text-primary-dark transition-colors">Acasă</a></li>
+        <li><a href="/comunitate-energie" class="block py-2 hover:text-primary-light dark:hover:text-primary-dark transition-colors">Comunități de Energie</a></li>
+        <li><a href="/energie-pe-bloc" class="block py-2 hover:text-primary-light dark:hover:text-primary-dark transition-colors">#EnergiePeBloc</a></li>
+        <li><a href="/one-stop-shop" class="block py-2 hover:text-primary-light dark:hover:text-primary-dark transition-colors">One Stop Shop</a></li>
+        <li><a href="/resurse" class="block py-2 hover:text-primary-light dark:hover:text-primary-dark transition-colors">Resurse</a></li>
+        <li><a href="/contact" class="block py-2 hover:text-primary-light dark:hover:text-primary-dark transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<script>
+  const mobileMenuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+  
+  mobileMenuButton?.addEventListener('click', () => {
+    mobileMenu?.classList.toggle('hidden');
+  });
+</script>
